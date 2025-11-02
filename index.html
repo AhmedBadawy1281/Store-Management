@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Css/bootstrap.min.css" />
+    <link rel="stylesheet" href="Css/all.min.css" />
+    <link rel="stylesheet" href="Css/Style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 class="text-center text-primary fw-bold my-5">Route Store</h1>
+    <div class="w-75 my-5 mx-auto">
+      <div class="text-primary mb-3">
+        <label>Product Name :</label>
+        <input oninput="validateData('pNameId' , 'pNameAlertId')" id="pNameId" class="form-control">
+        <p class="alert alert-danger d-none" id="pNameAlertId">Product Name Should Start With Capital Char Then Any Small Or Digits</p>
+      </div>
+      <div class="text-primary mb-3">
+        <label>Product Price :</label>
+        <input oninput="validateData('pPriceId' , 'pPriceAlertId')" id="pPriceId" class="form-control">
+        <p class="alert alert-danger d-none" id="pPriceAlertId">Please Enter Valid Number</p>
+      </div>
+      <div class="text-primary mb-3">
+        <label>Product Category :</label>
+        <input id="pCatId" class="form-control">
+      </div>
+      <div class="text-primary mb-3">
+        <label>Product Description :</label>
+        <textarea id="pDescId" class="form-control"></textarea>
+      </div>
+      <div class="text-primary mb-3">
+        <label>Product Image :</label>
+        <input id="pImgId" type="file" class="form-control">
+      </div>
+      <button onclick="addProduct()" id="btnAdd" class="btn btn-primary text-white">Add Product</button>
+      <button onclick="updateProduct()" id="btnUpdate" class="btn btn-warning text-white d-none">Update Product</button>
+    </div>
+
+    <input oninput="searchProduct()" id="searchId" class="form-control w-50 mx-auto" placeholder="Search Product">
+
+    <table class="w-75 my-5 mx-auto">
+      <thead>
+        <th class="text-primary">Name</th>
+        <th class="text-primary">Price</th>
+        <th class="text-primary">Category</th>
+        <th class="text-primary">Description</th>
+        <th class="text-primary">Image</th>
+        <th class="text-warning">Update Product</th>
+        <th class="text-danger">Delete Product</th>
+      </thead>
+
+      <tbody id="tBody">
+
+      </tbody>
+    </table>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
